@@ -7,8 +7,8 @@ Programming languages:
 - Intro Python from Intro to CS
 - Markdown
 
-Dev-ops: Linux, basic git commands  
-Soft skills: [intro to AI safety](https://www.coursera.org/learn/intro-to-ai-safety)  
+Dev-ops: Linux, basic git commands<br>
+Soft skills: [intro to AI safety](https://www.coursera.org/learn/intro-to-ai-safety)
 
 ## Future plans
 ### Learning
