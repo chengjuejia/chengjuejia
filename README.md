@@ -1,7 +1,10 @@
 Nice to meet ya! My name is Chengjue, but you can call me Kelvin.
 
 ## My repertoire
-Programming languages: basic Python from intro to computer science  
+Programming languages:  
+- Intro Python from Intro to CS
+- Intro Bash shell
+- Markdown
 Dev-ops: Linux, basic git commands  
 Soft skills: [intro to AI safety](https://www.coursera.org/learn/intro-to-ai-safety)  
 
