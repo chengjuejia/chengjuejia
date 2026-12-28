@@ -1,4 +1,4 @@
-Nice to meet ya! My name is Chengjue, but you can call me Kelvin.
+> **Nice to meet ya!** My name is Chengjue, but you can call me Kelvin.
 
 ## My repertoire
 Programming languages:
