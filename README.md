@@ -1,5 +1,8 @@
-> [!IMPORTANT]
-> **Nice to meet ya!** My name is Chengjue, but you can call me Kelvin. I'm currently a first year UVA student, and I intend to dual major electric and computer engineering. Feel free to reach out to me if you have any questions!
+> [!NOTE]
+> **Nice to meet ya!** My name is Chengjue, but you can call me Kelvin. I'm currently a first year UVA student, and I intend to dual major electric and computer engineering. Feel free to reach out!
+
+> [!TIP]
+> The links are resources I used to learn. Feel free to explore.
 
 ## My repertoire
 Programming languages:
