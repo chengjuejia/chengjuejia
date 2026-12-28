@@ -17,18 +17,7 @@ College classes:
   - Computer systems and organization: embedded C and assembly
   - Digital logic design: logic gates, boolean algebra, and microcontrollers
 
-GitHub student pack (we'll get there eventually):
-  - AI prompting and technical writing
-  - Data science and machine learning
-  - GitHub Foundations Certification prep
-  - Intro to Copilot
-  - Intro to GitHub
-  - Intro to open source
-  - Intro to web dev
-  - Launchpad: intro to JavaScript
-  - Mobile app development
-  - Virtual event kit
-
+GitHub student pack (we'll get there eventually)<br>
 Coursera (thanks, [Learn with Lukas](https://www.youtube.com/watch?v=E725Nav1aeg)!):
   - [Google project management](https://www.coursera.org/professional-certificates/google-project-management)
   - [Google UX Design](https://www.coursera.org/professional-certificates/google-ux-design)
