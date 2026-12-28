@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> **Nice to meet ya!** My name is Chengjue, but you can call me Kelvin.
+> **Nice to meet ya!** My name is Chengjue, but you can call me Kelvin. I'm currently a first year student of University of Virginia, intending dual majoring electric and computer engineering. Feel free to reach out to me!
 
 ## My repertoire
 Programming languages:
